@@ -1,3 +1,6 @@
+# Audio
+ro.hardware.audio_amplifier=a73xq
+
 # Bluetooth
 bluetooth.device.default_name=Galaxy A73 5G
 
